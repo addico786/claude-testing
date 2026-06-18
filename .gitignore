@@ -1,0 +1,10 @@
+# Secrets — never commit the PAT or any credentials
+.env
+.env.*
+
+# Claude Code credentials / local state
+.claude/.credentials.json
+.credentials.json
+
+# Personal, machine-specific Claude settings
+.claude/settings.local.json
